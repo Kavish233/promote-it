@@ -1,0 +1,82 @@
+body {
+    background: linear-gradient(180deg, #ffe08a 0%, #b6cfae 30%, #7ec8c9 50%, #e48c8c 100%);
+    font-family: Arial, sans-serif;
+}
+.timetable-grid {
+    display: grid;
+    grid-template-columns: 100px repeat(5, 1fr);
+    grid-auto-rows: 50px;
+    gap: 2px;
+    background: #b6cfae;
+    border-radius: 16px;
+    margin: 40px auto;
+    width: 90%;
+    max-width: 1200px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+}
+.timetable-header {
+    background: #ffb6c1;
+    font-weight: bold;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 1.1em;
+}
+.timetable-time {
+    background: #fffbe6;
+    text-align: right;
+    padding: 10px;
+    font-weight: bold;
+}
+.timetable-act {
+    background: #ffe08a;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 1em;
+    padding: 6px 2px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+}
+.timetable-act.pop { background: #ffe08a; }
+.timetable-act.hiphop { background: #b6cfae; }
+.timetable-act.electronic { background: #7ec8c9; }
+.timetable-act.rock { background: #e48c8c; }
+.timetable-act.other { background: #f3e6ff; }
+.timetable-title {
+    text-align: center;
+    font-size: 2em;
+    margin-top: 40px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+.timetable-date {
+    text-align: center;
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+.timetable-week2 {
+    text-align: center;
+    font-size: 1.5em;
+    margin: 50px 0 30px 0;
+    font-weight: bold;
+    background: #fffbe6;
+    border: 2px dashed #7ec8c9;
+    border-radius: 12px;
+    padding: 18px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.footer {
+    background: #f48c8c;
+    padding: 30px 0 10px 0;
+    text-align: center;
+    margin-top: 60px;
+}
+.footer-icons {
+    margin-top: 10px;
+}
+.footer-icons img {
+    width: 36px;
+    margin: 0 8px;
+    vertical-align: middle;
+} 
